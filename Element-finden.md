@@ -1,1 +1,5 @@
- 
+Für mich macht programmieren Spass und wenn ich die Chance erhalte für die Schule ein Projekt zu programmieren, bei dem ich entscheiden kann, was am Schluss das Ergebnis ist, motiviert das mich noch mehr. Es gibt vieles, das ich gerne ausprobieren würde. So erstellte ich mir eine Liste. Schlussendlich standen nur noch zwei Elemente auf dem Zettel. Erstens eine Fitnesstracking App, bei der die Fortschritte im Fitness mit Charts visuell dargestellt werden. Zweitens das Tageslogin Bonus Element. Die Entscheidung fiel schlussendlich auf letzteres. Fitnesstracker Apps gibts es mittlerweilen zu tausenden und die Arbeit daran hätte mich weniger motiviert. 
+
+Einen weiterer Pluspunkt, weshalb ich mich für den Tageslogin Bonus entschied, war eines meiner letzten Projekte quotenfuchs.ch. Dabei können User Coins auf Sportspiele tippen und diese dadurch vermehren. Da den User schnell die Coins ausgehen, war die Idee eines Bonus, für das tägliche einloggen, schnell auf dem Tisch. 
+
+Meine Idee für den Bonus, war eine möglichst simple Übersicht. Der User soll die Übersicht sofort verstehen und einfach wegklicken können. Ebenfalls war mir wichtig, dass für die Administratoren die Oberfläche einfach anpassbar sein soll. Mit dieser Idee im Kopf startete ich meine Aufgabe. 
