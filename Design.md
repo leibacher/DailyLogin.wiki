@@ -1,1 +1,0 @@
-Das Design soll möglichst 
